@@ -1,0 +1,73 @@
+services:
+  app:
+    build: .
+    init: true
+    environment:
+      EAI_DATA_DIR: /var/lib/eai
+      EAI_API_TOKEN: ${EAI_API_TOKEN:-}
+      EAI_WORKSPACE_TOKENS: ${EAI_WORKSPACE_TOKENS:-}
+      EAI_ALLOWED_HOSTS: ${EAI_ALLOWED_HOSTS:-localhost,127.0.0.1,[::1]}
+      EAI_MAX_UPLOAD_BYTES: ${EAI_MAX_UPLOAD_BYTES:-10485760}
+      EAI_CHUNK_SIZE: ${EAI_CHUNK_SIZE:-220}
+      EAI_CHUNK_OVERLAP: ${EAI_CHUNK_OVERLAP:-35}
+      EAI_CANDIDATE_K: ${EAI_CANDIDATE_K:-30}
+      EAI_APPROVAL_TTL_SECONDS: ${EAI_APPROVAL_TTL_SECONDS:-900}
+      EAI_QDRANT_URL: http://qdrant:6333
+      EAI_QDRANT_API_KEY: ${EAI_QDRANT_API_KEY:-}
+      EAI_EMBEDDING_MODEL: ${EAI_EMBEDDING_MODEL:-sentence-transformers/all-MiniLM-L6-v2}
+      EAI_RERANKER_MODEL: ${EAI_RERANKER_MODEL:-cross-encoder/ms-marco-MiniLM-L6-v2}
+      EAI_MODEL_LOCAL_ONLY: ${EAI_MODEL_LOCAL_ONLY:-false}
+      EAI_OLLAMA_URL: ${EAI_OLLAMA_URL:-}
+      EAI_OLLAMA_MODEL: ${EAI_OLLAMA_MODEL:-}
+      NO_PROXY: localhost,127.0.0.1,qdrant,ollama
+      no_proxy: localhost,127.0.0.1,qdrant,ollama
+    ports:
+      - "127.0.0.1:${EAI_HOST_PORT:-8009}:8000"
+    volumes:
+      - app-data:/var/lib/eai
+      - model-cache:/opt/model-cache
+    depends_on:
+      qdrant:
+        condition: service_healthy
+
+  qdrant:
+    image: qdrant/qdrant:v1.20.0
+    environment:
+      QDRANT__TELEMETRY_DISABLED: "true"
+      QDRANT__SERVICE__API_KEY: ${EAI_QDRANT_API_KEY:-}
+    command:
+      - bash
+      - -ec
+      - |
+        if [[ -z "$${QDRANT__SERVICE__API_KEY:-}" ]]; then
+          unset QDRANT__SERVICE__API_KEY
+        fi
+        exec ./entrypoint.sh
+    healthcheck:
+      test:
+        - CMD
+        - bash
+        - -ec
+        - |
+          exec 3<>/dev/tcp/127.0.0.1/6333
+          printf 'GET /readyz HTTP/1.1\r\nHost: localhost\r\nConnection: close\r\n\r\n' >&3
+          IFS= read -r status <&3
+          [[ $$status == *' 200 '* ]]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    volumes:
+      - vector-data:/qdrant/storage
+
+  ollama:
+    image: ollama/ollama:0.21.0
+    profiles:
+      - generative
+    volumes:
+      - ollama-models:/root/.ollama
+
+volumes:
+  app-data:
+  vector-data:
+  model-cache:
+  ollama-models:
