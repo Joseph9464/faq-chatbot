@@ -4,12 +4,16 @@
 
 An operations team can upload policies and handbooks, locate the passage behind a decision, and request a read-only analysis of a separate synthetic sales database. The application records which workflow steps ran and whether a human approved the SQL action. It runs locally on CPU without a paid API key.
 
+## Live demonstration
+
+[Open the public Streamlit demo](https://joseph-enterprise-ai.streamlit.app/). It runs the original BM25 retrieval and LangGraph workflow over the fictional operations handbook, with source citations, abstention and benchmark results. This lightweight read-only deployment does not enable uploads, dense retrieval, SQL execution or LLM generation. The [deployment source](https://github.com/Joseph9464/faq-chatbot/tree/render-demo/streamlit_demo) is maintained separately from the full local platform.
+
 ## Run locally
 
 Use Python 3.11 or 3.12. The commands below target Bash on Linux. On another operating system, use the CPU PyTorch wheel supported by your platform.
 
 ```bash
-git clone --branch portfolio-ai-2027 https://github.com/Joseph9464/faq-chatbot.git
+git clone https://github.com/Joseph9464/faq-chatbot.git
 cd faq-chatbot
 python -m venv .venv
 source .venv/bin/activate
