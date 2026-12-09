@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Enterprise workspace for document intelligence, evidence-backed answers, and evaluated retrieval.">
+  <title>Overview · Enterprise Agentic AI Platform</title>
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script defer src="/assets/app.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-overview" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8m-8 4h6"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8z"/><path d="M8.5 11.5h8"/></symbol>
+    <symbol id="i-workflow" viewBox="0 0 24 24"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="15" width="6" height="6" rx="1"/><path d="M9 6h7a2 2 0 0 1 2 2v7M6 9v7a2 2 0 0 0 2 2h7"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18M8 16v-3m5 3V8m5 8V5"/></symbol>
+    <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4m4-7 5-5 5 5m-5-5v12"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M13 5h6v6m0-6-8 8m5 0v5a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1h5"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4 4"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22c5-2 8-5.5 8-10V5l-8-3-8 3v7c0 4.5 3 8 8 10Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M20 6v5h-5m5 0a8 8 0 1 0 .1 4"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9m-3 3 3 3m-6 0 2 2"/></symbol>
+  </svg>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview" aria-label="Enterprise Agentic AI Platform overview">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>Enterprise AI <span class="brand-subtitle">Intelligence platform</span></span>
+      </a>
+      <nav class="navigation" aria-label="Primary navigation">
+        <span class="nav-group">Workspace</span>
+        <a href="#overview" data-view="overview" aria-current="page"><svg aria-hidden="true"><use href="#i-overview"/></svg>Overview</a>
+        <a href="#documents" data-view="documents"><svg aria-hidden="true"><use href="#i-file"/></svg>Documents</a>
+        <a href="#assistant" data-view="assistant"><svg aria-hidden="true"><use href="#i-message"/></svg>AI Assistant</a>
+        <a href="#workflow" data-view="workflow"><svg aria-hidden="true"><use href="#i-workflow"/></svg>Agent Workflows</a>
+        <span class="nav-group">Operations</span>
+        <a href="#evaluation" data-view="evaluation"><svg aria-hidden="true"><use href="#i-chart"/></svg>Evaluation</a>
+        <a href="#monitoring" data-view="monitoring"><svg aria-hidden="true"><use href="#i-pulse"/></svg>System Monitoring</a>
+      </nav>
+      <div class="sidebar-footer">
+        <a href="/docs" target="_blank" rel="noopener"><span>API reference</span><svg aria-hidden="true"><use href="#i-external"/></svg></a>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <button id="menu-toggle" class="icon-button menu-button" type="button" aria-label="Toggle navigation" aria-controls="sidebar" aria-expanded="false"><svg aria-hidden="true"><use href="#i-menu"/></svg></button>
+        <div class="breadcrumb"><span>Enterprise Agentic AI Platform</span><span class="crumb-separator" aria-hidden="true">/</span><span id="current-view">Overview</span></div>
+        <div class="top-actions">
+          <a id="top-status" class="status-pill" href="#monitoring"><span class="status-dot" aria-hidden="true"></span><span id="top-status-text">Checking API</span></a>
+          <button id="access-button" class="icon-button" type="button" aria-label="Configure API access" title="Configure API access"><svg aria-hidden="true"><use href="#i-key"/></svg></button>
+        </div>
+      </header>
+      <main id="main" class="main" tabindex="-1">
+        <div id="access-notice" class="notice notice-warning" hidden>
+          API authentication is required. <button id="access-notice-button" class="text-button" type="button">Enter an access token</button>
+        </div>
+
+        <section class="view" id="view-overview" aria-labelledby="title-overview">
+          <div class="hero">
+            <div class="hero-content">
+              <h1 id="title-overview">Document intelligence</h1>
+              <p>Search your documents, verify answers against their sources, and run controlled analysis workflows.</p>
+              <div class="hero-actions">
+                <a class="button primary" href="#documents"><svg aria-hidden="true"><use href="#i-upload"/></svg>Upload documents</a>
+                <a class="button on-dark" href="#assistant">Ask a question <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </div>
+            </div>
+          </div>
+          <div class="stat-grid" aria-label="Workspace summary">
+            <article class="stat-card"><span class="stat-icon"><svg aria-hidden="true"><use href="#i-file"/></svg></span><div><h2>Indexed documents</h2><p id="stat-documents" class="stat-value">—</p><p id="stat-chunks" class="stat-note">Checking workspace</p></div></article>
+            <article class="stat-card"><span class="stat-icon"><svg aria-hidden="true"><use href="#i-chart"/></svg></span><div><h2>Benchmark questions</h2><p id="stat-benchmark" class="stat-value">—</p><p id="stat-dataset" class="stat-note">Checking evaluation</p></div></article>
+            <article class="stat-card"><span class="stat-icon"><svg aria-hidden="true"><use href="#i-shield"/></svg></span><div><h2>SQL execution</h2><p class="stat-value stat-word">Read-only</p><p class="stat-note">Requires human approval</p></div></article>
+          </div>
+          <div class="overview-grid">
+            <article class="card">
+              <header class="card-header"><div><h2>Recent documents</h2><p>Sources indexed in this workspace</p></div><a class="text-link" href="#documents">View documents <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></header>
+              <div id="recent-documents" class="card-body" aria-live="polite"><p class="muted">Loading documents…</p></div>
+            </article>
+            <article class="card">
+              <header class="card-header"><div><h2>Retrieval evaluation</h2><p id="overview-evaluation-caption">Held-out benchmark</p></div><a class="text-link" href="#evaluation">View results <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></header>
+              <div id="overview-evaluation" class="card-body" aria-live="polite"><p class="muted">Loading results…</p></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="view" id="view-documents" aria-labelledby="title-documents" hidden>
+          <div class="page-heading"><h1 id="title-documents">Document Workspace</h1><p>Ingest files and inspect the exact passages returned by search.</p></div>
+          <div class="split-grid">
+            <article class="card">
+              <header class="card-header"><div><h2>Upload a document</h2><p>PDF, TXT, CSV, and Markdown</p></div></header>
+              <form id="upload-form" class="card-body form-stack">
+                <label class="drop-zone" id="drop-zone" for="document-file"><span class="section-icon"><svg aria-hidden="true"><use href="#i-upload"/></svg></span><strong>Choose a file or drop it here</strong><span id="selected-file" class="muted">Select one document to index</span><input id="document-file" name="file" type="file" accept=".pdf,.txt,.csv,.md,.markdown" required></label>
+                <div class="form-actions"><button class="button primary" type="submit">Index document <svg aria-hidden="true"><use href="#i-arrow"/></svg></button><span id="upload-status" class="form-status" role="status"></span></div>
+              </form>
+            </article>
+            <article class="card">
+              <header class="card-header"><div><h2>Search the index</h2><p>Inspect ranked passages and source locations</p></div></header>
+              <form id="search-form" class="card-body form-stack">
+                <div class="field"><label for="search-query">Search query</label><input id="search-query" maxlength="4000" placeholder="Search a topic, phrase, or term" required></div>
+                <div class="field"><label for="search-method">Retrieval method</label><select id="search-method"><option value="bm25">BM25</option><option value="dense">Dense</option><option value="hybrid">Hybrid · BM25 + dense</option><option value="rerank">Hybrid + reranking</option></select></div>
+                <div class="form-actions"><button class="button primary" type="submit"><svg aria-hidden="true"><use href="#i-search"/></svg>Find passages</button><span id="search-status" class="form-status" role="status"></span></div>
+              </form>
+            </article>
+          </div>
+          <article id="search-section" class="card" hidden>
+            <header class="card-header"><div><h2>Search results</h2><p id="search-summary"></p></div></header>
+            <div id="search-results" class="card-body result-list" aria-live="polite"></div>
+          </article>
+          <article id="source-section" class="card" hidden>
+            <header class="card-header"><div><h2 id="source-title">Document passages</h2><p id="source-summary"></p></div><a class="button secondary compact" href="#documents">Close source</a></header>
+            <div id="source-results" class="card-body result-list" aria-live="polite"></div>
+          </article>
+          <article class="card" id="indexed-documents">
+            <header class="card-header"><div><h2>Indexed documents</h2><p>Document inventory and extracted chunks</p></div><button id="refresh-documents" class="button secondary compact" type="button"><svg aria-hidden="true"><use href="#i-refresh"/></svg>Refresh</button></header>
+            <div id="document-list" class="card-body" aria-live="polite"><p class="muted">Loading documents…</p></div>
+          </article>
+        </section>
+
+        <section class="view" id="view-assistant" aria-labelledby="title-assistant" hidden>
+          <div class="page-heading"><h1 id="title-assistant">AI Assistant</h1><p>Ask a question and inspect the evidence supporting the answer.</p></div>
+          <div class="assistant-grid">
+            <article class="card">
+              <header class="card-header"><div><h2>Ask the workspace</h2><p>Choose document search or read-only demo SQL</p></div></header>
+              <form id="assistant-form" class="card-body form-stack">
+                <div class="field"><label for="assistant-question">Question</label><textarea id="assistant-question" rows="4" maxlength="4000" placeholder="What does the document say about…?" required></textarea></div>
+                <div class="form-grid">
+                  <div class="field"><label for="assistant-route">Route</label><select id="assistant-route"><option value="auto">Automatic</option><option value="documents">Documents</option><option value="sql">Demo SQL</option></select></div>
+                  <div class="field" id="assistant-mode-field"><label for="assistant-mode">Answer mode</label><select id="assistant-mode"><option value="extractive">Extractive</option><option value="generative" disabled>Generative · Ollama</option></select></div>
+                </div>
+                <div class="field" id="assistant-method-field"><label for="assistant-method">Retrieval method</label><select id="assistant-method"><option value="bm25">BM25</option><option value="dense">Dense</option><option value="hybrid">Hybrid · BM25 + dense</option><option value="rerank">Hybrid + reranking</option></select></div>
+                <p id="mode-help" class="help-text">Extractive mode quotes retrieved text about your question.</p>
+                <div class="form-actions"><button class="button primary" type="submit">Run assistant <svg aria-hidden="true"><use href="#i-arrow"/></svg></button><span id="assistant-status" class="form-status" role="status"></span></div>
+              </form>
+              <div id="assistant-answer" class="answer-box" aria-live="polite" hidden></div>
+            </article>
+            <article class="card">
+              <header class="card-header"><div><h2>Source citations</h2><p>Evidence attached to the latest answer</p></div></header>
+              <div id="source-citations" class="card-body result-list" aria-live="polite"></div>
+            </article>
+          </div>
+        </section>
+
+        <section class="view" id="view-workflow" aria-labelledby="title-workflow" hidden>
+          <div class="page-heading"><h1 id="title-workflow">Agent Workflow Inspector</h1><p>See which agents ran, their outcomes, and any human approval step.</p></div>
+          <article class="card">
+            <header class="card-header"><div><h2>Execution history</h2><p id="workflow-caption">Run the assistant to populate the trace</p></div><a class="button secondary compact" href="#assistant">Open assistant <svg aria-hidden="true"><use href="#i-arrow"/></svg></a></header>
+            <div class="card-body">
+              <div id="workflow-tools" class="run-tools" hidden><div class="field"><label for="run-select">Execution</label><select id="run-select"></select></div><button id="refresh-runs" class="button secondary compact" type="button"><svg aria-hidden="true"><use href="#i-refresh"/></svg>Refresh</button></div>
+              <div id="workflow-trace" aria-live="polite"></div>
+            </div>
+          </article>
+        </section>
+
+        <section class="view" id="view-evaluation" aria-labelledby="title-evaluation" hidden>
+          <div class="page-heading"><h1 id="title-evaluation">Evaluation Dashboard</h1><p>Compare retrieval methods and inspect measured answer quality on held-out data.</p></div>
+          <div id="evaluation-content" aria-live="polite"><p class="muted">Loading benchmark results…</p></div>
+        </section>
+
+        <section class="view" id="view-monitoring" aria-labelledby="title-monitoring" hidden>
+          <div class="page-heading"><h1 id="title-monitoring">System Monitoring</h1><p>Inspect the API and its configured services.</p></div>
+          <article class="card">
+            <header class="card-header"><div><h2>Service health</h2><p id="health-checked-at">Checking the API</p></div><button id="refresh-health" class="button secondary compact" type="button"><svg aria-hidden="true"><use href="#i-refresh"/></svg>Refresh</button></header>
+            <div id="health-details" class="card-body" aria-live="polite"><p class="muted">Loading health information…</p></div>
+          </article>
+        </section>
+      </main>
+      <footer class="workspace-footer"><span>Enterprise Agentic AI Platform</span><a href="/docs" target="_blank" rel="noopener">OpenAPI documentation <svg aria-hidden="true"><use href="#i-external"/></svg></a></footer>
+    </div>
+  </div>
+  <dialog id="access-dialog" class="access-dialog" aria-labelledby="access-title">
+    <form id="access-form" class="form-stack">
+      <h2 id="access-title">API access</h2>
+      <p class="help-text">Use a workspace access token issued by the platform operator. It is stored for this browser tab.</p>
+      <div class="field"><label for="workspace-name">Workspace</label><input id="workspace-name" value="demo" maxlength="63" autocomplete="off" spellcheck="false" pattern="[a-z0-9][a-z0-9\-]{0,62}" required></div>
+      <div class="field"><label for="access-token">Access token</label><input id="access-token" type="password" spellcheck="false" autocomplete="off"></div>
+      <div class="form-actions"><button class="button primary" type="submit">Save access</button><button id="cancel-access" class="button secondary" type="button">Cancel</button></div>
+    </form>
+  </dialog>
+</body>
+</html>
